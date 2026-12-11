@@ -1,5 +1,7 @@
 # Quick start: Claude Code on UCI HPC3
 
+**Second laptop?** Start with the [multi-laptop home/office guide](docs/MULTIPLE_LAPTOPS.md). Generate a **new passphrase-protected SSH key on each device**.
+
 > **First time?** Follow the detailed [step-by-step tutorial](docs/STEP_BY_STEP_TUTORIAL.md) with labeled Mac/HPC3 commands, expected outputs and graphical figures.
 
 ![Daily workflow](figures/04-daily.svg)
