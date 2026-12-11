@@ -11,7 +11,7 @@
 
 ![Daily](figures/04-daily.svg)
 
-A dedicated compute-node SSH server is created with SLURM and is **time-limited**. Your personalized MacBook reconnection script successfully refreshed an expired allocation and connected to a new node on December 11, 2026. A fully generalized public automation script is **not yet validated**; the script placeholder in this repository intentionally does not submit jobs.
+A dedicated compute-node SSH server is created with SLURM and is **time-limited**. Your personalized MacBook reconnection script successfully refreshed an expired allocation and connected to a new node on December 11, 2026. The public configurable reconnection script is included in [scripts/reconnect_hpc3.sh](scripts/reconnect_hpc3.sh), but it has **not yet been independently live-tested** across different HPC3 user accounts.
 
 ## First-time setup
 
@@ -34,3 +34,13 @@ Select **Choose environment → New Environment → SSH**. Set **SSH host** to `
 [Quick start](QUICKSTART.md) · [Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
 Licensed under [MIT](LICENSE).
+## Scripts
+
+- [`reconnect_hpc3.sh`](scripts/reconnect_hpc3.sh): configurable daily helper; **generic version requires live testing**.
+- [`setup_hpc3.sh`](scripts/setup_hpc3.sh): create starter SSH config only when no config exists.
+- [`start_ssh_server.sh`](scripts/start_ssh_server.sh): manual SLURM submission on HPC3.
+- [`check_connection.sh`](scripts/check_connection.sh): test compute alias.
+- [`update_ssh_config.sh`](scripts/update_ssh_config.sh): manual endpoint fallback.
+- [`stop_ssh_server.sh`](scripts/stop_ssh_server.sh): confirm and cancel one specific SSH allocation.
+
+**Validation:** The original personalized helper passed an actual macOS-to-HPC3 test. The generic script, automated reuse and helper variants have not yet been fully validated in live HPC3 sessions.
