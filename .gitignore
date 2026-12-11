@@ -1,0 +1,10 @@
+*.out
+*.log
+.reconnect-job
+.reconnect.lock
+.env
+id_ed25519*
+id_rsa*
+*.pem
+*.key
+.DS_Store

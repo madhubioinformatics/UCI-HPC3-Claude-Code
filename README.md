@@ -1,3 +1,36 @@
-# UCI HPC3 × Claude Code
+# Claude Code on UCI HPC3
 
-Visual setup guide and automated SSH/SLURM reconnection for UCI HPC3. Documentation and security guidance are being added.
+![Connection architecture](figures/01-architecture.svg)
+
+**Visual, beginner-friendly community guide to connect Claude Desktop/Code with UCI HPC3 over SSH and SLURM.** Maintainer: **Madhu Sudhana Saddala, Ph.D.** Based on a workflow shared by lab colleague Sai. **Not official UCI RCIC or Anthropic documentation.**
+
+> [!IMPORTANT]
+> Use only authorized HPC3 allocations and seek institutional approval before sending unpublished, confidential, or regulated research data to an external AI service. SSH transport alone does not guarantee AI prompts or file content remain on HPC3.
+
+## Daily workflow
+
+![Daily](figures/04-daily.svg)
+
+A dedicated compute-node SSH server is created with SLURM and is **time-limited**. Your personalized MacBook reconnection script successfully refreshed an expired allocation and connected to a new node on December 11, 2026. A fully generalized public automation script is **not yet validated**; the script placeholder in this repository intentionally does not submit jobs.
+
+## First-time setup
+
+![Setup](figures/02-setup.svg)
+
+Follow the [installation instructions](docs/INSTALLATION.md) to set up personal SSH keys, the `hpc3` login alias and `hpc3-cpu` compute alias, then verify `ssh hpc3`. Use your own authorized allocation account and writable project folder. Read the [official RCIC VS Code/SSH guide](https://rcic.uci.edu/account/login.html#using-vscode), [SLURM guide](https://rcic.uci.edu/slurm/slurm.html) and [acceptable use policy](https://rcic.uci.edu/account/acceptable-use.html).
+
+## Automated reconnection architecture
+
+![Reconnection](figures/03-reconnect.svg)
+
+The tested local helper checks for an active SSH server allocation, submits a new dedicated SLURM job if necessary, reads the allocated compute host and port, backs up and updates local SSH configuration, then tests SSH. **Never accept an unfamiliar SSH host fingerprint without independently verifying it with RCIC.** Cluster VPN and Duo interaction may still be necessary.
+
+## Claude Desktop configuration
+
+Select **Choose environment → New Environment → SSH**. Set **SSH host** to `hpc3-cpu`. Leave **SSH port** and **SSH key** empty to use your existing SSH configuration. Choose a writable approved worktree directory and test the connection.
+
+## Documentation
+
+[Quick start](QUICKSTART.md) · [Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+
+Licensed under [MIT](LICENSE).

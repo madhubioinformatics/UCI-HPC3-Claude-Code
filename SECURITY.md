@@ -1,0 +1,2 @@
+# Security
+Never commit SSH private keys, access tokens, passwords, research datasets or unredacted institutional logs. Independently verify new compute-node SSH fingerprints through a trusted UCI RCIC channel. Do not disable host-key verification. SSH connections do not guarantee external AI services keep prompts or file contents on HPC3. Obtain UCI/PI/IRB approvals before exposing confidential or regulated research material. Respect SLURM allocations and institutional usage policies.
