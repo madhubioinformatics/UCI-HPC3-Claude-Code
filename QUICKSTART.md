@@ -1,8 +1,28 @@
-# Quick start
-1. Follow the official [UCI HPC3 login guide](https://rcic.uci.edu/account/login.html#using-vscode) and confirm your SSH login works.
-2. Configure two aliases in your computer's ~/.ssh/config: hpc3 for the login node, and hpc3-cpu for an allocated compute node through ProxyJump hpc3.
-3. Use your authorized SLURM account and approved project directory. Do not copy another lab's account.
-4. Run the tested reconnect script on your MacBook.
-5. In Claude Desktop select the hpc3-cpu SSH alias; leave explicit SSH port and key fields empty.
-6. Verify newly encountered SSH fingerprints independently with RCIC.
+# Quick start: Claude Code on UCI HPC3
+
+> **First time?** Follow the detailed [step-by-step tutorial](docs/STEP_BY_STEP_TUTORIAL.md) with labeled Mac/HPC3 commands, expected outputs and graphical figures.
+
 ![Daily workflow](figures/04-daily.svg)
+
+1. **LOCAL MAC:** Connect UCI VPN when required and confirm `ssh hpc3` succeeds.
+2. **LOCAL MAC:** Configure `Host hpc3-cpu` with `ProxyJump hpc3` as shown in the [tutorial](docs/STEP_BY_STEP_TUTORIAL.md).
+3. **LOCAL MAC:** Install the helper from this cloned repository:
+
+   ```bash
+   mkdir -p ~/bin
+   cp scripts/reconnect_hpc3.sh ~/bin/hpc3-reconnect
+   chmod 700 ~/bin/hpc3-reconnect
+   ```
+
+4. **LOCAL MAC:** Export **your own** authorized settings:
+
+   ```bash
+   export HPC3_ACCOUNT="YOUR_AUTHORIZED_SLURM_ACCOUNT"
+   export HPC3_WORKDIR="/YOUR/APPROVED/PROJECT/claude_hpc3"
+   export HPC3_PARTITION="highmem"
+   ```
+
+5. **LOCAL MAC:** Run `~/bin/hpc3-reconnect`. Verify new compute-node fingerprints through RCIC.
+6. **Claude Desktop:** Select SSH host `hpc3-cpu`. Leave port and key fields blank; choose an approved writable remote worktree folder.
+
+**Status:** The personalized helper has been live-tested; the generalized public version still requires wider validation. See [troubleshooting](docs/TROUBLESHOOTING.md) and [security](SECURITY.md).
