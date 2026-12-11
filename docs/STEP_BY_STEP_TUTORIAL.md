@@ -4,6 +4,8 @@
 
 > **Community tutorial, not official RCIC/Anthropic documentation.** Start with [RCIC's login and VS Code guide](https://rcic.uci.edu/account/login.html#using-vscode) and [RCIC SLURM guide](https://rcic.uci.edu/slurm/slurm.html). Only use authorized cluster allocations and research data approved for your external AI workflow. Follow institutional VPN, Duo and SSH key security policies.
 
+> **Using two laptops?** After this initial setup, use the [home/office and multiple-laptop guide](MULTIPLE_LAPTOPS.md) to register a separate SSH key per laptop and manage reconnections safely.
+
 ## What you will learn
 
 ![Setup diagram](../figures/02-setup.svg)
