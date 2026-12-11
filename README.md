@@ -13,6 +13,12 @@
 
 [**Open the complete tutorial →**](docs/STEP_BY_STEP_TUTORIAL.md)
 
+## Connect from different laptops (home and office)
+
+![Two laptops and one authorized HPC3 account](figures/05-multiple-laptops.svg)
+
+**Using an office laptop and a home laptop?** Follow the new [**step-by-step multiple-laptop tutorial**](docs/MULTIPLE_LAPTOPS.md). UCI RCIC requires a **different, passphrase-protected private SSH key for each device**; register each public key with your own HPC3 account. Each laptop must have its own SSH configuration and reconnection helper, but can connect to the same approved account, work directory and dedicated running SSH allocation when reuse works. Do not share SSH private keys or user accounts. The public helper's multi-laptop reuse is not yet independently verified.
+
 ## Daily workflow
 
 ![Daily](figures/04-daily.svg)
@@ -37,7 +43,7 @@ Select **Choose environment → New Environment → SSH**. Set **SSH host** to `
 
 ## Documentation
 
-[Complete step-by-step tutorial](docs/STEP_BY_STEP_TUTORIAL.md) · [Quick start](QUICKSTART.md) · [Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+[Multiple laptops tutorial](docs/MULTIPLE_LAPTOPS.md) · [Complete step-by-step tutorial](docs/STEP_BY_STEP_TUTORIAL.md) · [Quick start](QUICKSTART.md) · [Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
 Licensed under [MIT](LICENSE).
 ## Scripts
