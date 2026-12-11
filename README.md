@@ -7,6 +7,12 @@
 > [!IMPORTANT]
 > Use only authorized HPC3 allocations and seek institutional approval before sending unpublished, confidential, or regulated research data to an external AI service. SSH transport alone does not guarantee AI prompts or file content remain on HPC3.
 
+## Start here: complete step-by-step tutorial
+
+**New to SSH, SLURM or Claude Desktop?** Follow the **[10-step illustrated tutorial](docs/STEP_BY_STEP_TUTORIAL.md)** from initial HPC3 login through automatic daily reconnection. Each command is labeled for the **local Mac** or **HPC3 login node**, with example output and checkpoints.
+
+[**Open the complete tutorial →**](docs/STEP_BY_STEP_TUTORIAL.md)
+
 ## Daily workflow
 
 ![Daily](figures/04-daily.svg)
@@ -31,7 +37,7 @@ Select **Choose environment → New Environment → SSH**. Set **SSH host** to `
 
 ## Documentation
 
-[Quick start](QUICKSTART.md) · [Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+[Complete step-by-step tutorial](docs/STEP_BY_STEP_TUTORIAL.md) · [Quick start](QUICKSTART.md) · [Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
 Licensed under [MIT](LICENSE).
 ## Scripts
